@@ -12,14 +12,14 @@ Quick links to source documents (in the main repo):
 - Discovery notes: https://github.com/BCusack/Seon/blob/main/Project/Discovery.md
 
 ## What is the Seon?
-- A companion that is ear‑first, ambient, bounded, and consent‑forward.
+- A companion that is non‑phone‑centric, ambient, bounded, and consent‑forward.
 - No infinite feeds; salience‑led interactions; privacy‑by‑design.
 
 ## Overview
 The Seon explores a humane everyday AI: a companion that helps you do and feel better without capturing your attention. It meets you in the moment and then lets you go. This wiki summarises the core ideas and points to the canonical documents in the main repository.
 
 ## Core principles (at a glance)
-- Ear‑first, screen‑optional: voice and short prompts; glanceable surfaces when needed.
+- Non‑phone‑centric, screen‑optional: voice and short prompts; glanceable surfaces when needed.
 - Bounded by default: interactions are time‑limited (seconds, not sessions).
 - Salience over novelty: context‑aware prompts only when they matter.
 - Privacy‑by‑design: local‑first where feasible; explicit consent for retention; transparent logs.
@@ -42,7 +42,7 @@ See: White paper (memory model) and the Jill–Bob example.
 
 ## Roadmap snapshot
 - Foundations: research, ethics, and interaction patterns; local‑first and device mesh exploration.
-- MVP: ear‑first companion behaviours (micro‑briefing, check‑ins), basic memory, admin dashboard.
+- MVP: non‑phone‑centric companion behaviours (micro‑briefing, check‑ins), basic memory, admin dashboard.
 - Pilot: opt‑in user testing; refine attention etiquette and guardrails.
 - Scale: integrations and broader device surfaces.
 
@@ -51,7 +51,7 @@ Details: Project planning & grants.
 ## Start here
 - Vision and definitions: see the White paper.
 - Interface principles: see Communication & interfacing.
-- Why ear‑first and bounded? see Beyond doomscrolling.
+- Why non‑phone‑centric and bounded? see Beyond doomscrolling.
 
 ## Contributing
 - This repository is All Rights Reserved. Contributions via issues/PRs are welcome for discussion; content reuse requires explicit permission.
