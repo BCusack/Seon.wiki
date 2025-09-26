@@ -15,6 +15,39 @@ Quick links to source documents (in the main repo):
 - A companion that is ear‑first, ambient, bounded, and consent‑forward.
 - No infinite feeds; salience‑led interactions; privacy‑by‑design.
 
+## Overview
+The Seon explores a humane everyday AI: a companion that helps you do and feel better without capturing your attention. It meets you in the moment and then lets you go. This wiki summarises the core ideas and points to the canonical documents in the main repository.
+
+## Core principles (at a glance)
+- Ear‑first, screen‑optional: voice and short prompts; glanceable surfaces when needed.
+- Bounded by default: interactions are time‑limited (seconds, not sessions).
+- Salience over novelty: context‑aware prompts only when they matter.
+- Privacy‑by‑design: local‑first where feasible; explicit consent for retention; transparent logs.
+- No infinite feeds, no streaks, no slot‑machine rewards.
+
+## Interaction patterns
+- Micro‑briefing: 30–90‑second summary of what matters now.
+- Check‑in: quick reflection with optional follow‑ups; defaults to silence.
+- Query/answer: concise answers and sources; no rabbit holes.
+- Save‑for‑later: capture deep dives without opening feeds.
+
+See: Communication & interfacing (interaction contracts) and Beyond doomscrolling (why bounded interactions).
+
+## Memory and privacy
+- Ephemeral context buffer with decay.
+- Salience‑based promotion to longer‑term memory only with consent.
+- Lightweight graph linking people ↔ events ↔ tasks to support relevance without hoarding.
+
+See: White paper (memory model) and the Jill–Bob example.
+
+## Roadmap snapshot
+- Foundations: research, ethics, and interaction patterns; local‑first and device mesh exploration.
+- MVP: ear‑first companion behaviours (micro‑briefing, check‑ins), basic memory, admin dashboard.
+- Pilot: opt‑in user testing; refine attention etiquette and guardrails.
+- Scale: integrations and broader device surfaces.
+
+Details: Project planning & grants.
+
 ## Start here
 - Vision and definitions: see the White paper.
 - Interface principles: see Communication & interfacing.
@@ -26,3 +59,7 @@ Quick links to source documents (in the main repo):
 ## Style & references
 - UK English; Chicago author–date for references.
 - See also: References & Style (planned).
+
+---
+
+Tip: Use the links above to view canonical documents in the main repo. The wiki is a curated map; the source of truth lives in the referenced Markdown files.
