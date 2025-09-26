@@ -1,4 +1,3 @@
-# Seon Wiki (Home)
 
 Welcome to the Seon project wiki. This space provides an accessible, browsable overview of the vision, research, and planning materials.
 
@@ -19,7 +18,7 @@ Quick links to source documents (in the main repo):
 The Seon explores a humane everyday AI: a companion that helps you do and feel better without capturing your attention. It meets you in the moment and then lets you go. This wiki summarises the core ideas and points to the canonical documents in the main repository.
 
 ## Core principles (at a glance)
-- Non‑phone‑centric, screen‑optional: voice and short prompts; glanceable surfaces when needed.
+- Non‑phone‑centric, in-ear device communication.
 - Bounded by default: interactions are time‑limited (seconds, not sessions).
 - Salience over novelty: context‑aware prompts only when they matter.
 - Privacy‑by‑design: local‑first where feasible; explicit consent for retention; transparent logs.
